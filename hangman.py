@@ -7,7 +7,7 @@ secret_word = random.choice(word_list)
 guessed = ""
 chances = 6
 
-print("=== Welcome to Hangman Game ===")
+print("Welcome to Hangman Game")
 
 while chances > 0:
 
